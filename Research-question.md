@@ -10,15 +10,20 @@ Declared goal of this event was the "integration of science with the other realm
 
 # Research question
 
-* Which institutions did the participants belong to? 
-* * 
-* What is their educational background?
-* What is their scientific field?
-* What are the participats' nationalities?
-* When were the participants born?
-* Where the participants members of organisations?
-* Were participants connected outside of the conference (publish together, etc.)?
-* Did the participants attend other conferences?
-* Which role did the participants play at the conference (talk, theoretical or practical workshop)?
-* What were the names of the participants' talks or workshops?   
+* How can the participants be characterized?
+  * Which institutions did the participants belong to? 
+  * What is their educational background?
+  * What is their scientific field?
+  * What are the participats' nationalities?
+  * When were the participants born?
+
+* What kind of knowledge do the participants generate and deseminate?
+  * Which role did the participants play at the conference (talk, theoretical or practical workshop)?
+  * What were the names of the participants' talks or workshops?   
+
+* How are the participants connected?
+  * Were the participants members of the same organisations?
+  * Were participants connected outside of the conference (publish together, etc.)?
+  * Did the participants attend other conferences together?
+  
 
