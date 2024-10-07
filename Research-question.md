@@ -8,3 +8,11 @@ The cortona week, a week long summer school hosted anually between 1985 and 2017
 
 Declared goal of this event was the "integration of science with the other realms of life" (p.2, 1985) and to give room for the discussion of otherwise neglected aspects such as "spiritual healing, homeopatic medicine, the effect of drugs on the state of consciousness".
 
+# Research question
+
+* Which institutions did the participants belong to? 
+* What is their educational background?
+* What is their scientific field?
+* Nationality of the participats
+*  
+
