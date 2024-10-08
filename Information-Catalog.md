@@ -15,6 +15,20 @@
 
 ## University
 * university_id
+* attends_id
+* name
+* university_subject_connection_id
+
+## university_subject_connection
+* university_subject_connection_id
+* university_id
+* name
+* start_date
+* end_date
+
+## university_subject
+* university_subject_id
+* university_subjection_connection_id
 
 ## main_event
 * main_event_id
