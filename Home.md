@@ -1,3 +1,3 @@
 Welcome to the digital_history wiki!
 
-[[Test][]]
+[[Test][Information Catalog]]
