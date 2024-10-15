@@ -1,7 +1,8 @@
 # Objects 
 
 ## person
-* Name
+* name
+* gender
 * date of birth
 * country of origin
 * education
