@@ -26,10 +26,16 @@
 * name
 * theory or practical
 
+## organization
+* name
+* date established
+* date abolished
+
 
 # Relations between objects
 
 * a person attended a university between certain time points
+* a person is a member of an organization between certain time points
 * a person attended an event 
 * a person gave a workshop or talk
 * workshop/talks are given at certain events 
