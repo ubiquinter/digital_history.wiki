@@ -7,7 +7,14 @@
 * education
 * occupation
 * event participation
-* membership of organization 
+* membership of organization
+* publications
+* role at cortona
+
+## university
+* name
+* degree
+* location 
 
 ## events
 * name
@@ -17,4 +24,12 @@
 
 ## workshops and talks
 * name
+* theory or practical
 
+
+# Relations between objects
+
+* a person attended a university between certain time points
+* a person attended an event 
+* a person gave a workshop or talk
+* workshop/talks are given at certain events 
