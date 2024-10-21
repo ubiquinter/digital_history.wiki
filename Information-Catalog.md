@@ -17,15 +17,24 @@
 * degree
 * location 
 
-## events
+## event
 * name
+* title
 * date
 * place
 * number of participants
 
-## workshops and talks
-* name
+## workshop
+* title
 * theory or practical
+
+## talk
+* title
+
+## body work
+* title 
+
+## concert
 
 ## organization
 * name
@@ -38,5 +47,5 @@
 * a person attended a university between certain time points
 * a person is a member of an organization between certain time points
 * a person attended an event 
-* a person gave a workshop or talk
-* workshop/talks are given at certain events 
+* a person gave a workshop/talk, lead body work exercises, or gave a concert
+* workshop/talks/body work exercises/concerts are given at certain events 
