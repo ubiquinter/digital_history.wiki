@@ -27,12 +27,15 @@
 ## workshop
 * title
 * theory or practical
+* full abstract?
 
 ## talk
 * title
+* full abstract?
 
 ## body work
 * title 
+* full abstract?
 
 ## concert
 
