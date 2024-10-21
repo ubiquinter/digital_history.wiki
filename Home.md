@@ -1,4 +1,10 @@
-Welcome to the digital_history wiki!
+# Cortona Week 
 
-[[Test][Information Catalog]]
+## Table of contents
+
+### Exploratory phase
+* Research agenda and questions
+* List of persons
+* Information catalog
+
 
