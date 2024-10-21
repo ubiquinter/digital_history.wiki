@@ -7,7 +7,7 @@
 * country of origin
 * education
 * occupation
-* event participation
+* event participation (curate a list of notable events in new age milieu)
 * membership of organization
 * publications
 * role at cortona
