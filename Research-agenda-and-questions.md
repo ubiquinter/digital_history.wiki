@@ -20,6 +20,7 @@ Declared goal of this event was the "integration of science with the other realm
 * What kind of knowledge do the participants generate and disseminate?
   * Which role did the participants play at the conference (talk, theoretical or practical workshop)?
   * What were the names of the participants' talks or workshops?   
+  * How can the abstracts be characterized (topical modeling, word frequency,...?)?
 
 * How are the participants connected?
   * Were the participants members of the same organisations?
