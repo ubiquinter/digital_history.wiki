@@ -1,5 +1,8 @@
 # Research agenda
 
+![beatles_in_india](https://github.com/user-attachments/assets/3853a761-ca6a-46e2-8e12-ed5bbe676f56)
+
+
 In the early 1970s a critique of rationality, the mechanistic world view and the institution of science had become ubiquitous in the counter culture scene. Such knowledge was seen as a root cause of environmental destruction, and the physical and psychological problems of people in the modern society. Instead of Maoist theory, the "irrational" in form of dreams, perceived indigenous knowledge, or eastern spirituality, became interesting as the foundation of a new form of politics. Personal change through such practices as meditation, hallucinatory drug use, yoga or therapy, was now considered the way towards a more liveable society.
 
 By 1980 this search for alternative knowledge had given rise to the widely diverse New Age movement that encompassed anything from Anthroposophy to astrology and new paganism. The relationship of this movement to the established sciences was complicated. Generally, far from being anti-scientific, the New Age philosophy was fascinated by certain scientific findings, particularly in quantum physics, and used the sciences as legitimation for their own world view. On the other hand, the established sciences were dismissive of these perceived misappropriations and their claims to scientific insight.
