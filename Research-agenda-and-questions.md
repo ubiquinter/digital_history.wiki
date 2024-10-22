@@ -1,6 +1,7 @@
 # Research agenda
 
 ![beatles_in_india](https://github.com/user-attachments/assets/3853a761-ca6a-46e2-8e12-ed5bbe676f56)
+_The Beatles in India 1968 with Yogi Maharishi_
 
 
 In the early 1970s a critique of rationality, the mechanistic world view and the institution of science had become ubiquitous in the counter culture scene. Such knowledge was seen as a root cause of environmental destruction, and the physical and psychological problems of people in the modern society. Instead of Maoist theory, the "irrational" in form of dreams, perceived indigenous knowledge, or eastern spirituality, became interesting as the foundation of a new form of politics. Personal change through such practices as meditation, hallucinatory drug use, yoga or therapy, was now considered the way towards a more liveable society.
