@@ -11,6 +11,7 @@
 * membership of organization
 * publications
 * role at cortona
+* connections to other people of interest
 
 ## university
 * name
