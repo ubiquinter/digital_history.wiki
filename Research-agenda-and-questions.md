@@ -9,7 +9,7 @@ In the early 1970s a critique of rationality, the mechanistic world view and the
 By 1980 this search for alternative knowledge had given rise to the widely diverse New Age movement that encompassed anything from Anthroposophy to astrology and new paganism. The relationship of this movement to the established sciences was complicated. Generally, far from being anti-scientific, the New Age philosophy was fascinated by certain scientific findings, particularly in quantum physics, and used the sciences as legitimation for their own world view. On the other hand, the established sciences were dismissive of these perceived misappropriations and their claims to scientific insight.
 
 ![image](https://github.com/user-attachments/assets/a731359e-de15-4023-b8a1-2d8ddb86ed8f)
-
+_Conference in Alpbach 1983, also present his Holiness the Dalai Lama_
 
 The cortona week, a week long summer school hosted anually between 1985 and 2017, presents an interesting case as it brought together both established natural scientists and persons of the New Age community, while being tolerated and later facilitated by the ETH in Zurich. In Cortona, eventual nobel laureates like Richard Ernst (chemistry, 1991) or Anton Zeilinger (physics, 2022) spent a week  with artists, buddhist monks, and the who-is-who of New Age thinkers (e.g. David Bohm, Fritjof Capra, Rupert Sheldrake, Francisco Varela).    
 
