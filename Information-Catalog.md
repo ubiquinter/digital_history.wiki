@@ -13,7 +13,7 @@
 * role at cortona
 * connections to other people of interest
 
-## university
+## educational facility
 * name
 * degree
 * location 
@@ -27,18 +27,9 @@
 
 ## workshop
 * title
+* description (talk, theoretical or practical workshop, body work, concert)
 * theory or practical
 * full abstract?
-
-## talk
-* title
-* full abstract?
-
-## body work
-* title 
-* full abstract?
-
-## concert
 
 ## organization
 * name
