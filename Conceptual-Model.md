@@ -92,7 +92,7 @@ Properties
 Set of differnet fields of knowledge/practice that can be learned. In most cases the link to an organization is done within the class Subject reflecting the fact that most people studied a certain subject at a certain organization (university). There are examples thinkable in which a person studies something, e.g. Yoga, but did so not by attending a certain organization but by staying traveling through a certain place. This reflected in the potential connection to class Place.
 
 Properties
-*name: Name of the subject as taken from the sources. e.g. "Biochemistry"
+* name: Name of the subject as taken from the sources. e.g. "Biochemistry"
  
 ## Place
 Set of geographical locations.
