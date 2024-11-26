@@ -26,7 +26,7 @@ Properties
 * notes: A space for notes that describe the interaction between Person and Workshop for easier understanding; e.g. "Luisi gives "Making Cortona""
 
 ## Event
-Class of events is a set of all premediated get-togethers of multiple people for a specific purpose (in our case mostly the disemination of knowledge). 
+Class of events is a set of all premediated get-togethers of multiple people for a specific purpose (in our case mostly the disemination of knowledge). An event is always hosted at a certain location and thus connected to class Place. 
 
 Properties
 * description: Is a classification given by me. Main classes: Cortona and non-Cortona. Non-Cortona even will be classified from how they are treated in literatur (e.g. scientific conference, New Age); e.g. "Cortona"
@@ -68,25 +68,37 @@ Properties
 * end_date: Year a person stopped pursuing a certain occupation of organization. NULL when the person never stopped and is still alive OR if no end date is known: e.g. "2003"
 
 ## Occupation
-A set of different occupations that are pursuied by persons.
+A set of different occupations that are pursuied by persons. Most often an occupation is connected to a certain organization in which the work takes place e.g. Professor at ETH Zürich. Sometimes the occupation is not connected to an organization but directly to class Place e.g. "artist" in "Zürich".
 
 Properties
 * description: Description or name of the occupation that is pursued. Should be take from the sources. e.g. "Professor für makromolekulare Chemie"
 
 ## Organization
-An organization is a group of people and their institutions that pursue a common goal. Could be a University, a think tank, a non-profit foundation etc.
+An organization is a group of people and their institutions that pursue a common goal. Could be a University, a think tank, a non-profit foundation etc. An Organization can be situated at a certain geographical location and thus connected to class Place. e.g. "ETH Zürich" is location in "Zürich"
 
 Properties
 * name: The official name that the organization has given itself. e.g. "ETH Zürich"
 * description: A classifier given by me that groups organizations of similar characteristics. So far: "Univerität", "Weiterbildungs und Beratunginstitut", "Forschungsinstitit", "gegenkulturelle Gruppierung"
 
  ## Study
-A temporal class that describes the interaction between a person and a particular field of knowledge (class Subject). The interaction is the uptake of knowledge/practices for a certain amount of time. 1 person can have studied multiple subjects and 1 subject can be studied by multiple persons.
+A temporal class that describes the interaction between a person and a particular field of knowledge (class Subject). The interaction is the uptake of knowledge/practices for a certain amount of time. 1 person can have studied multiple subjects and 1 subject can be studied by multiple persons. 
 
 Properties
 * start_date: Year in which the person started studying the subject. Often the start date is not known and NULL
 * end_date: Year in which the person stopped studying the subject. e.g. "1963"
-* description: Decsription of the type of study activity the person has been undergoing. 
+* description: Decsription of the type of study activity the person has been undergoing. e.g. "Promotion" or "Diplom"
+
+## Subject
+Set of differnet fields of knowledge/practice that can be learned. In most cases the link to an organization is done within the class Subject reflecting the fact that most people studied a certain subject at a certain organization (university). There are examples thinkable in which a person studies something, e.g. Yoga, but did so not by attending a certain organization but by staying traveling through a certain place. This reflected in the potential connection to class Place.
+
+Properties
+*name: Name of the subject as taken from the sources. e.g. "Biochemistry"
+ 
+## Place
+Set of geographical locations.
+
+Properties
+* name: Name of the geographical location. e.g. "Zürich"
 
 
 
