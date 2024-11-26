@@ -60,9 +60,34 @@ Properties
 * description: Free form description of the type of interaction. 
 * source: As these connections are sometimes of a more ephemeral sort e.g. "friendship" and thus constitute historic knowledge (and not information), the source should be given in these cases.
 
+## Pursuit
+A temporal class that describes how a person is either pursuing an occupation for a certain amount of time or is a member of an organization for a certain amount of time. 1 person can have pursuit multiple occupations and 1 occupation can be pursuied by multiple persons. The same holds for the interaction between persons an organizations.
 
+Properties
+* start_date: Year the pursuit of an occupation or oranization by a specific person started: e.g. "1984"
+* end_date: Year a person stopped pursuing a certain occupation of organization. NULL when the person never stopped and is still alive OR if no end date is known: e.g. "2003"
 
- 
+## Occupation
+A set of different occupations that are pursuied by persons.
+
+Properties
+* description: Description or name of the occupation that is pursued. Should be take from the sources. e.g. "Professor für makromolekulare Chemie"
+
+## Organization
+An organization is a group of people and their institutions that pursue a common goal. Could be a University, a think tank, a non-profit foundation etc.
+
+Properties
+* name: The official name that the organization has given itself. e.g. "ETH Zürich"
+* description: A classifier given by me that groups organizations of similar characteristics. So far: "Univerität", "Weiterbildungs und Beratunginstitut", "Forschungsinstitit", "gegenkulturelle Gruppierung"
+
+ ## Study
+A temporal class that describes the interaction between a person and a particular field of knowledge (class Subject). The interaction is the uptake of knowledge/practices for a certain amount of time. 1 person can have studied multiple subjects and 1 subject can be studied by multiple persons.
+
+Properties
+* start_date: Year in which the person started studying the subject. Often the start date is not known and NULL
+* end_date: Year in which the person stopped studying the subject. e.g. "1963"
+* description: Decsription of the type of study activity the person has been undergoing. 
+
 
 
 
