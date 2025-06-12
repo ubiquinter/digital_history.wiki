@@ -20,10 +20,16 @@ Properties
 * date: Day.Month when workhop was held. Different days are separate by semi-colon; e.g. "20.9; 24.9"
 
 ## Categories
-Class Categories contains categories that I have bestowed on an instance of class Workshop. These categories are derived from the description of the workshop as it is given in the corresponding Cortona-pamphlet. They are chosen to be as close to the text as possible. Additionally each instance of Categories has been associated with one of 7 meta-categories that group the categories based on their thematic similarity. 
+Class Categories contains categories that I have bestowed on an instance of class Workshop. These categories are derived from the description of the workshop as it is given in the corresponding Cortona-pamphlet. They are chosen to be as close to the text as possible. Additionally each instance of Categories has been associated with an instance of class Meta_category that contains one of 7 meta-categories that group the categories based on their thematic similarity. 
 
 Properties
 * categories: Name of a category e.g. "Bewusstseinserweiterung", "Kybernetik"
+
+
+## Meta_category
+Class contains the 7 meta-categories that group the categories used to classify the workshop contents.
+
+Properties
 * meta_category: One of 7 meta-categories that group categories: 1: Gesellschaft, 2: Wissenschaft, 3: Theorie und Philosophie, 4: Kunst und Kultur, 5: Spiritualität, 6: Alternative Praxis, 7: Praxis des Workshops
 
 ## Presentation
@@ -75,18 +81,19 @@ Properties
 * end_date: Year a person stopped pursuing a certain occupation of organization. NULL when the person never stopped and is still alive OR if no end date is known: e.g. "2003"
 
 ## Occupation
-A set of different occupations that are pursuied by persons. Most often an occupation is connected to a certain organization in which the work takes place e.g. Professor at ETH Zürich. Sometimes the occupation is not connected to an organization but directly to class Place e.g. "artist" in "Zürich".
+A set of different occupations that are pursued by persons. Each instance of occupation is associated to a meta-category that combines multiple occupations based on similarity. This association is given within the class as a property.
 
 Properties
-* description: Description or name of the occupation that is pursued. Should be take from the sources. e.g. "Professor für makromolekulare Chemie"
+* description: Description or name of the occupation that is pursued. Is a slightly abstracted concept taken from the sources. e.g. "Professor:in" for the source description of "Professor für makromolekulare Chemie". 
+* meta_category: Higher meta-category that is associated with various occupations based on their similarity. e.g. the instances "Privatdozent:in", "Professor:in", "Forscher:in", "Associate Professor", "Dekan", "Lecturer", "Lehrbeauftragte:r", "Wissenschaftliche:r Mitarbeiter:in" are all given the meta_category "Universitätposten"
 
 ## Organization
-An organization is a group of people and their institutions that pursue a common goal. Could be a University, a think tank, a non-profit foundation etc. An Organization can be situated at a certain geographical location and thus connected to class Place. e.g. "ETH Zürich" is location in "Zürich"
+An organization is a group of people and their institutions that pursue a common goal. Could be a University, a think tank, a non-profit foundation etc. An Organization can be situated at a certain geographical location and thus connected to class Place. e.g. "ETH Zürich" is location in "Zürich". Within the class each instance has a property meta_category in which organizations are classified on a higher level.
 
 Properties
 * name: The official name that the organization has given itself. e.g. "ETH Zürich"
-* description: A classifier given by me that groups organizations of similar characteristics. So far: "Univerität", "Weiterbildungs und Beratunginstitut", "Forschungsinstitit", "gegenkulturelle Gruppierung"
-
+* meta_category: A higher classifier given by me that groups organizations of similar characteristics: 
+* description: A freefrom description of additional details if necessary. 
  ## Study
 A temporal class that describes the interaction between a person and a particular field of knowledge (class Subject). The interaction is the uptake of knowledge/practices for a certain amount of time. 1 person can have studied multiple subjects and 1 subject can be studied by multiple persons. 
 
@@ -107,6 +114,8 @@ Set of geographical locations.
 Properties
 * name: Name of the geographical location. e.g. "Zürich"
 
+## Information
+In class Information each instance corresponds to some information that has been gleaned from a Cortona-Pamphlet about a certain person. As such each instance is necessarily connected to an instance of Event and an instance of Person. Additionally it is connected to either an instance of classe Pursuit, Study, Publication, Connection or Participation
 
-
-
+Properties
+* note: Space for free form notes 
