@@ -5,9 +5,11 @@ A member of class person is a human being either alive or dead.
 
 Properties
 * name: First name, middle name, last name; exp: "Pier Luigi Luisi"
-* gender: man (m), woman (w), non-binary (nb): exp: "m"
+* gender: man (m), woman (w): exp: "m"
 * birth date: year of birth; exp: "1938"
 * death_date: year of death, NULL when still alive; exp: NULL
+* nationality: country that constitutes the nationality of the person: e.g. "Italien"
+* note: Space for additional free from notes and description
 
 ## Workhop
 A member of class workshop is a temporally bounded conveyance of knowledge/practices that takes place at a certain event.
@@ -50,7 +52,8 @@ Properties
 A temporal class that describes the connection between class Event and class Person. Each instance stores the information of 1 Person attending 1 event. Needed because multiple people can attend the same event and 1 Person can attend multiple event.
 
 Properties
-* description: A classifier describing in which function the person attended the event. So far: "Organiation", "Workshop-Leiter", "Teilnehmer", "Vortrag"
+* description: A classifier describing in which function the person attended the event. e.g. "Organiation", "Workshop-Leiter", "Teilnehmer", "Vortrag"
+* note: Space for free form notes and additional description.
 
 ## Publication
 A set of all published pieces of media. Most often books or scientific papers.
@@ -88,12 +91,13 @@ Properties
 * meta_category: Higher meta-category that is associated with various occupations based on their similarity. e.g. the instances "Privatdozent:in", "Professor:in", "Forscher:in", "Associate Professor", "Dekan", "Lecturer", "Lehrbeauftragte:r", "Wissenschaftliche:r Mitarbeiter:in" are all given the meta_category "Universitätposten"
 
 ## Organization
-An organization is a group of people and their institutions that pursue a common goal. Could be a University, a think tank, a non-profit foundation etc. An Organization can be situated at a certain geographical location and thus connected to class Place. e.g. "ETH Zürich" is location in "Zürich". Within the class each instance has a property meta_category in which organizations are classified on a higher level.
+An organization is a group of people and their institutions that pursue a common goal. Could be a University, a think tank, a non-profit foundation etc. An Organization can be situated at a certain geographical location and can thus connected to class Place. e.g. "ETH Zürich" is location in "Zürich". Within the class each instance has a property meta_category in which organizations are classified on a higher level.
 
 Properties
 * name: The official name that the organization has given itself. e.g. "ETH Zürich"
 * meta_category: A higher classifier given by me that groups organizations of similar characteristics: 
 * description: A freefrom description of additional details if necessary. 
+
  ## Study
 A temporal class that describes the interaction between a person and a particular field of knowledge (class Subject). The interaction is the uptake of knowledge/practices for a certain amount of time. 1 person can have studied multiple subjects and 1 subject can be studied by multiple persons. 
 
