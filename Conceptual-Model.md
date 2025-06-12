@@ -34,11 +34,14 @@ Class contains the 7 meta-categories that group the categories used to classify 
 Properties
 * meta_category: One of 7 meta-categories that group categories: 1: Gesellschaft, 2: Wissenschaft, 3: Theorie und Philosophie, 4: Kunst und Kultur, 5: Spiritualität, 6: Alternative Praxis, 7: Praxis des Workshops
 
+## Topics
+
+
 ## Presentation
 A temporal class that describes the connection between class workshop and classs Person. Each instance stores the information of 1 Person giving 1 workshop. Needed because multiple people can give the same workshop and 1 Person can give multiple workshops.
 
 Properties
-* notes: A space for notes that describe the interaction between Person and Workshop for easier understanding; e.g. "Luisi gives "Making Cortona""
+* notes: A space for notes that describe at which Cortona event that workshop took place. Solely for ease of understanding.
 
 ## Event
 Class of events is a set of all premediated get-togethers of multiple people for a specific purpose (in our case mostly the disemination of knowledge). An event can either be a single get together at a specific location and time in which case it is connected to class Place and has a property date. An event can also encompass a series of such events that have been organized by the same organization (e.g. "Mind and Life" a yearly event held at various locations but always organized by the organization "Mind and Life Institute". In this case the instance of Event is connection to an instance of class Organization.
@@ -62,12 +65,14 @@ Properties
 * name: Title of the publication; e.g. "The System View of Life: A Unifying Vision"
 * date: Year of the first edition of the publication; e.g. "2014"
 * publishing_house: Publishing house that edited and distributed the first edition of the publication; e.g. "Cambridge University Press"
+# note: Place for freeform notes and further description.
 
 ##  Publishing
 A temporal class that describes the connection between class Publication and class Person. Each instance stores the information of 1 Person being involved in the production of 1 publication. Needed because multiple people can be involved for the same publication and 1 person can be involved with multiple publications.
 
 Properties
-* description: Classification of the type of involvement of the person. So far: "author", "co-author", "first-author", "last-author", "nth-author"
+* description: Classification of the type of involvement of the person. e.g. "author", "Editor"
+* notes: Space for freeform notes and description
 
 ## Connection
 A temporal class that describes the connection between two instances of class person. The interaction is directed with one person designated "Source" and one person designated "Target". This allows for bi-directional relationships such as "friendship", as well as uni-directional such as "was student of".
@@ -77,11 +82,14 @@ Properties
 * source: As these connections are sometimes of a more ephemeral sort e.g. "friendship" and thus constitute historic knowledge (and not information), the source should be given in these cases.
 
 ## Pursuit
-A temporal class that describes how a person is either pursuing an occupation for a certain amount of time or is a member of an organization for a certain amount of time. 1 person can have pursuit multiple occupations and 1 occupation can be pursuied by multiple persons. The same holds for the interaction between persons an organizations.
+A temporal class that describes how a person is either pursuing an occupation for a certain amount of time or is a member of an organization for a certain amount of time. 1 person can have pursuit multiple occupations and 1 occupation can be pursuied by multiple persons. The same holds for the interaction between persons an organizations. Each instance necessarily connects a person with an instance of class Occupation. Often also with Organization or Place.  
 
 Properties
-* start_date: Year the pursuit of an occupation or oranization by a specific person started: e.g. "1984"
+* start_date: Year the pursuit of an occupation or organization by a specific person started: e.g. "1984"
 * end_date: Year a person stopped pursuing a certain occupation of organization. NULL when the person never stopped and is still alive OR if no end date is known: e.g. "2003"
+* details: Further details about the pursuit that have been taken from the source
+* source: Link or citation from where the information is taken. If no source is listed the information was taken from a cortona pamphlet.
+* notes: Space for freeform notes or description.
 
 ## Occupation
 A set of different occupations that are pursued by persons. Each instance of occupation is associated to a meta-category that combines multiple occupations based on similarity. This association is given within the class as a property.
@@ -99,24 +107,28 @@ Properties
 * description: A freefrom description of additional details if necessary. 
 
  ## Study
-A temporal class that describes the interaction between a person and a particular field of knowledge (class Subject). The interaction is the uptake of knowledge/practices for a certain amount of time. 1 person can have studied multiple subjects and 1 subject can be studied by multiple persons. 
+A temporal class that describes the interaction between a person and a particular field of knowledge (class Subject). The interaction is the uptake of knowledge/practices for a certain amount of time. 1 person can have studied multiple subjects and 1 subject can be studied by multiple persons. Additionally often a connection between instance of Person and Instance of Organization, Place or Connection is given indicating where and through what means the person received knowledge.
 
 Properties
 * start_date: Year in which the person started studying the subject. Often the start date is not known and NULL
 * end_date: Year in which the person stopped studying the subject. e.g. "1963"
 * description: Decsription of the type of study activity the person has been undergoing. e.g. "Promotion" or "Diplom"
+* details: Further details taken from the source. 
 
 ## Subject
-Set of differnet fields of knowledge/practice that can be learned. In most cases the link to an organization is done within the class Subject reflecting the fact that most people studied a certain subject at a certain organization (university). There are examples thinkable in which a person studies something, e.g. Yoga, but did so not by attending a certain organization but by staying traveling through a certain place. This reflected in the potential connection to class Place.
+Set of differnet fields of knowledge/practice that can be learned. The property meta_category groups thematically similar fields.
 
 Properties
 * name: Name of the subject as taken from the sources. e.g. "Biochemistry"
+* meta_category: Description of higher level meta-categories given by me: e.g. "Geisteswissenschaften", "Naturwissenschaften", "Spiritualität", "Kunst", "Medizin", "Psychotherapie", "Wirtschaft" 
  
 ## Place
-Set of geographical locations.
+Set of geographical locations. 
 
 Properties
-* name: Name of the geographical location. e.g. "Zürich"
+* name: Name of the geographical location.  e.g. "Zürich, Schweiz"
+* country: Country in which the geographical location is located. 
+* metacategoryCountry: A metacategory, continent in which each country is located:"Europa", "Asien", "Afrika", "Amerika"
 
 ## Information
 In class Information each instance corresponds to some information that has been gleaned from a Cortona-Pamphlet about a certain person. As such each instance is necessarily connected to an instance of Event and an instance of Person. Additionally it is connected to either an instance of classe Pursuit, Study, Publication, Connection or Participation
