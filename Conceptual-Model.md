@@ -19,6 +19,13 @@ Properties
 * abstract: Copy of abstract as given by the event description. Can be long
 * date: Day.Month when workhop was held. Different days are separate by semi-colon; e.g. "20.9; 24.9"
 
+## Categories
+Class Categories contains categories that I have bestowed on an instance of class Workshop. These categories are derived from the description of the workshop as it is given in the corresponding Cortona-pamphlet. They are chosen to be as close to the text as possible. Additionally each instance of Categories has been associated with one of 7 meta-categories that group the categories based on their thematic similarity. 
+
+Properties
+* categories: Name of a category e.g. "Bewusstseinserweiterung", "Kybernetik"
+* meta_category: One of 7 meta-categories that group categories: 1: Gesellschaft, 2: Wissenschaft, 3: Theorie und Philosophie, 4: Kunst und Kultur, 5: Spiritualität, 6: Alternative Praxis, 7: Praxis des Workshops
+
 ## Presentation
 A temporal class that describes the connection between class workshop and classs Person. Each instance stores the information of 1 Person giving 1 workshop. Needed because multiple people can give the same workshop and 1 Person can give multiple workshops.
 
@@ -26,10 +33,10 @@ Properties
 * notes: A space for notes that describe the interaction between Person and Workshop for easier understanding; e.g. "Luisi gives "Making Cortona""
 
 ## Event
-Class of events is a set of all premediated get-togethers of multiple people for a specific purpose (in our case mostly the disemination of knowledge). An event is always hosted at a certain location and thus connected to class Place. 
+Class of events is a set of all premediated get-togethers of multiple people for a specific purpose (in our case mostly the disemination of knowledge). An event can either be a single get together at a specific location and time in which case it is connected to class Place and has a property date. An event can also encompass a series of such events that have been organized by the same organization (e.g. "Mind and Life" a yearly event held at various locations but always organized by the organization "Mind and Life Institute". In this case the instance of Event is connection to an instance of class Organization.
 
 Properties
-* description: Is a classification given by me. Main classes: Cortona and non-Cortona. Non-Cortona even will be classified from how they are treated in literatur (e.g. scientific conference, New Age); e.g. "Cortona"
+* description: Is a classification given by me. Main classes: Cortona and non-Cortona. Non-Cortona events will be classified from how they are treated in literatur (e.g. scientific conference, New Age); e.g. "Cortona"
 * title: Official title as given in the sources; e.g. "Cortona 1"
 * date: Year the conference was held; e.g. "1985"
 
