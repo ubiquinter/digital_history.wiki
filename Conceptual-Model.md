@@ -17,9 +17,7 @@ A member of class workshop is a temporally bounded conveyance of knowledge/pract
 Properties
 * name: Name or title of the workshop as given in the event information; eg: "Making Cortona"
 * description: Is a classification of the type of workshop. The classification is taken as given in the event information. For example Cortona 2002 destinguihes between morning activities, lectures, theoretical workhops, ateliers, creativity workshops.; eg: "Creative workshop"
-* classification: Is a classification as given by me. Choice of classifiers will only be fixed after more thorough reading of sources.
-* abstract: Copy of abstract as given by the event description. Can be long
-* date: Day.Month when workhop was held. Different days are separate by semi-colon; e.g. "20.9; 24.9"
+* notes: Space for additional freeform notes.
 
 ## Categories
 Class Categories contains categories that I have bestowed on an instance of class Workshop. These categories are derived from the description of the workshop as it is given in the corresponding Cortona-pamphlet. They are chosen to be as close to the text as possible. Additionally each instance of Categories has been associated with an instance of class Meta_category that contains one of 7 meta-categories that group the categories based on their thematic similarity. 
@@ -35,7 +33,9 @@ Properties
 * meta_category: One of 7 meta-categories that group categories: 1: Gesellschaft, 2: Wissenschaft, 3: Theorie und Philosophie, 4: Kunst und Kultur, 5: Spiritualität, 6: Alternative Praxis, 7: Praxis des Workshops
 
 ## Topics
+Class that associates instances of class Workshop with instances of class Categories thereby providing a qualitative description of the content of a workshop. 
 
+*notes: Provides the sentence or part of a sentence from the source (Cortona-pamphlet) upon which the decision to use a certain category was based.
 
 ## Presentation
 A temporal class that describes the connection between class workshop and classs Person. Each instance stores the information of 1 Person giving 1 workshop. Needed because multiple people can give the same workshop and 1 Person can give multiple workshops.
@@ -65,7 +65,7 @@ Properties
 * name: Title of the publication; e.g. "The System View of Life: A Unifying Vision"
 * date: Year of the first edition of the publication; e.g. "2014"
 * publishing_house: Publishing house that edited and distributed the first edition of the publication; e.g. "Cambridge University Press"
-# note: Place for freeform notes and further description.
+* note: Place for freeform notes and further description.
 
 ##  Publishing
 A temporal class that describes the connection between class Publication and class Person. Each instance stores the information of 1 Person being involved in the production of 1 publication. Needed because multiple people can be involved for the same publication and 1 person can be involved with multiple publications.
