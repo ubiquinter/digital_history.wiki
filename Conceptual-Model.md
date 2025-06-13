@@ -135,3 +135,7 @@ In class Information each instance corresponds to some information that has been
 
 Properties
 * note: Space for free form notes 
+
+
+# Conceptual model
+![cortona_week_database_conceptual_map](https://github.com/user-attachments/assets/a41bc0ba-3828-4e17-af5e-62ef3cdaf521)
