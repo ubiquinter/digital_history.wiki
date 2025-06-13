@@ -44,3 +44,4 @@
 * a person attended an event 
 * a person gave a workshop/talk, lead body work exercises, or gave a concert
 * workshop/talks/body work exercises/concerts are given at certain events 
+* a person is directly connected to a different person through friendship/mentorship/relationship etc.
