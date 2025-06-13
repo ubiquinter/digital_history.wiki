@@ -10,8 +10,11 @@ Three networks can be generated from the database:
 * combination of the two that contains both the social as well as the workshop-network and in which nodes of class Person are additionally connected to nodes of class Workshop if the person in question has given the workshop at a Cortona-Week event as designated by Class Presentation.
 
 
-# Prepare file for import into Gephi
+# Prepare social-network for import into Gephi
 For import into Gephi a .csv file for all the nodes of the networks and a second .csv file for the edges between those nodes have to be created.
+[Python file containing code for social-network](https://github.com/ubiquinter/digital_history/blob/main/notebooks/create_node_and_edge_files.ipynb)
+
+[Python file with code concerning workshop-network](https://github.com/ubiquinter/digital_history/blob/main/notebooks/network_categories_talks.ipynb)
 
 # Analysis in Gephi
 
